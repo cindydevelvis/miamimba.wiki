@@ -13,7 +13,7 @@ Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh 
 
 <table>
 <tr>
-<td>![](https://avatars1.githubusercontent.com/u/20785009?v=3&s=198) <br>Janice Smith, Project Manager </td>
+<td>(https://avatars1.githubusercontent.com/u/20785009?v=3&s=198) <br>Janice Smith, Project Manager </td>
 <td>![](https://avatars1.githubusercontent.com/u/20785146?v=3&s=198) <br>Tony Malarkey, Lead Developer</td>
 </tr>
 </table>
