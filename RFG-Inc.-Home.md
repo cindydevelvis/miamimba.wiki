@@ -11,7 +11,7 @@ Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh 
 
 ### Fifth Third Contacts
 
-<table>
+<table style="text-align: center;">
 <tr>
 <td><img src="https://avatars1.githubusercontent.com/u/20785009?v=3&s=198"/> <br>Janice Smith, Project Manager </td>
 <td><img src="https://avatars1.githubusercontent.com/u/20785146?v=3&s=198"/> <br>Tony Malarkey, Lead Developer</td>
