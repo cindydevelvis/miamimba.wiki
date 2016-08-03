@@ -6,8 +6,8 @@ Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh 
 * Electronic deposit
 
 ## RBG Contacts
-![](https://avatars1.githubusercontent.com/u/20785009?v=3&s=300)
+![](https://avatars1.githubusercontent.com/u/20785009?v=3&s=198)
 Janice Smith, Project Manager
 
-![](https://avatars1.githubusercontent.com/u/20785146?v=3&s=400)
+![](https://avatars1.githubusercontent.com/u/20785146?v=3&s=198)
 Tony Malarkey, Lead Developer
